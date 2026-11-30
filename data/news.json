@@ -1,7 +1,47 @@
 {
-  "updated": "2026年11月30日 23:17 JST",
+  "updated": "2026年12月01日 07:55 JST",
   "clouds": {
     "azure": [
+      {
+        "title": "Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+        "link": "https://azure.microsoft.com/updates?id=582195",
+        "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn more.",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
+      {
+        "title": "Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
+        "link": "https://azure.microsoft.com/updates?id=582067",
+        "summary": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
+      {
+        "title": "Public Preview: IPv6 support for Azure Storage",
+        "link": "https://azure.microsoft.com/updates?id=582247",
+        "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "AZURE"
+      },
+      {
+        "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and…",
+        "link": "https://azure.microsoft.com/updates?id=582307",
+        "summary": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance,…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
       {
         "title": "Public Preview: ECMP Nexthop",
         "link": "https://azure.microsoft.com/updates?id=582326",
@@ -161,49 +201,19 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AZURE"
-      },
-      {
-        "title": "Generally Available: Files knowledge source for Foundry IQ",
-        "link": "https://azure.microsoft.com/updates?id=581368",
-        "summary": "Upload files directly to a managed knowledge source in Foundry IQ. Foundry IQ processes and indexes the files for retrieval through a knowledge base, so you don't need to provision a storage account…",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
-      },
-      {
-        "title": "Public Preview: Call model router without a deployment in Microsoft Foundry",
-        "link": "https://azure.microsoft.com/updates?id=581378",
-        "summary": "Microsoft Foundry now lets you use model router without deploying it first. In a region that supports model router, set model to auto in a Responses or Chat Completions request to your Foundry…",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
-      },
-      {
-        "title": "Public Preview: Use the Messages API with model router in Microsoft Foundry",
-        "link": "https://azure.microsoft.com/updates?id=581383",
-        "summary": "Model router in Microsoft Foundry supports the Messages API in public preview. Messages-based applications and coding tools can use automatic model selection while keeping the Anthropic request and…",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
-      },
-      {
-        "title": "Public Preview: Use your model deployments with model router in Microsoft Foundry",
-        "link": "https://azure.microsoft.com/updates?id=581388",
-        "summary": "Model router in Microsoft Foundry can use your existing model deployments to serve routed requests, in public preview. This helps you use capacity you already have while model router selects a model…",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
       }
     ],
     "aws": [
+      {
+        "title": "AWS Interconnect - last mile is now generally available with AT&T",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+        "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&amp;T. You can now connect your data center, branch office, or colocation facility to AWS through AT&amp;T's…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
       {
         "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
@@ -265,16 +275,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
-        "summary": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
         "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized…",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
         "summary": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental…",
@@ -282,6 +282,16 @@
         "date_iso": "2026-11-30",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
+        "summary": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a…",
+        "date": "2026年11月30日",
+        "date_iso": "2026-11-30",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -362,16 +372,6 @@
         "date_iso": "2026-11-30",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Quick for legal teams (Preview)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview/",
-        "summary": "Announcing legal capabilities for AWS Quick, available through specialized plugins that brings legal work into one governed workspace. Legal professionals have long coordinated across disconnected…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
@@ -609,6 +609,36 @@
     ],
     "oci": [
       {
+        "title": "IPv6 Support",
+        "link": "https://docs.oracle.com/iaas/releasenotes/oci/ipv6.htm",
+        "summary": "",
+        "date": "2026年11月30日",
+        "date_iso": "2026-11-30",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
+        "title": "Ability to choose Autonomous Recovery Service as the backup destination in Oracle Database@Azure",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-dedicated/adbd-recovery-service.htm",
+        "summary": "",
+        "date": "2026年11月24日",
+        "date_iso": "2026-11-24",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "OCI"
+      },
+      {
+        "title": "TP and TPURGENT Services for Autonomous AI Lakehouse",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-dedicated/adbd-services-lakehouse.htm",
+        "summary": "",
+        "date": "2026年11月24日",
+        "date_iso": "2026-11-24",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
         "title": "Retain backups after database termination",
         "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-retain-backup.htm",
         "summary": "",
@@ -679,26 +709,6 @@
         "tag": "OCI"
       },
       {
-        "title": "Oracle Autonomous AI Vector Databases",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-vec-db.htm",
-        "summary": "",
-        "date": "2026年11月17日",
-        "date_iso": "2026-11-17",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "Update for Oracle-Managed Heterogeneous Connectivity Database Links",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-update-db-link.htm",
-        "summary": "",
-        "date": "2026年11月17日",
-        "date_iso": "2026-11-17",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "OCI"
-      },
-      {
         "title": "Updates to OCI Kubernetes Engine (OKE) cluster add-ons",
         "link": "https://docs.oracle.com/iaas/releasenotes/conteng/conteng-Add-on-release-notes-Oct-2026-Release-Note.htm",
         "summary": "",
@@ -729,6 +739,26 @@
         "tag": "OCI"
       },
       {
+        "title": "Oracle Autonomous AI Vector Databases",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-vec-db.htm",
+        "summary": "",
+        "date": "2026年11月17日",
+        "date_iso": "2026-11-17",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "Update for Oracle-Managed Heterogeneous Connectivity Database Links",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-update-db-link.htm",
+        "summary": "",
+        "date": "2026年11月17日",
+        "date_iso": "2026-11-17",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "OCI"
+      },
+      {
         "title": "Customize egress and add mounts in jobs running on compute targets",
         "link": "https://docs.oracle.com/iaas/releasenotes/data-science/egress-mounts-jobs-compute-targets.htm",
         "summary": "",
@@ -736,36 +766,6 @@
         "date_iso": "2026-11-11",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
-        "tag": "OCI"
-      },
-      {
-        "title": "AI-Assisted Queries for Table Hyperlinks",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-ai-table-hyperlink.htm",
-        "summary": "",
-        "date": "2026年11月10日",
-        "date_iso": "2026-11-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "Support Agent-to-Agent (A2A) and MCP Server as Built-in Tools",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-support-mcp-server.htm",
-        "summary": "",
-        "date": "2026年11月10日",
-        "date_iso": "2026-11-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "OCI"
-      },
-      {
-        "title": "Estimated concurrent sessions for Graph Studio and Oracle Machine Learning",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-estimated-sessions.htm",
-        "summary": "",
-        "date": "2026年11月10日",
-        "date_iso": "2026-11-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
         "tag": "OCI"
       },
       {
@@ -789,21 +789,21 @@
         "tag": "OCI"
       },
       {
-        "title": "Enhanced Flow Runtime nodes and resource limits",
-        "link": "https://docs.oracle.com/iaas/releasenotes/internet-of-things/update-11102026.htm",
+        "title": "AI-Assisted Queries for Table Hyperlinks",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-ai-table-hyperlink.htm",
         "summary": "",
         "date": "2026年11月10日",
         "date_iso": "2026-11-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "OCI"
       },
       {
-        "title": "Device Data FHIR Service adds eleven FHIR R4 resource types",
-        "link": "https://docs.oracle.com/iaas/releasenotes/device-data-fhir/additional-fhir-r4-resources.htm",
+        "title": "Support Agent-to-Agent (A2A) and MCP Server as Built-in Tools",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-support-mcp-server.htm",
         "summary": "",
-        "date": "2026年11月6日",
-        "date_iso": "2026-11-06",
+        "date": "2026年11月10日",
+        "date_iso": "2026-11-10",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "OCI"
