@@ -1,7 +1,17 @@
 {
-  "updated": "2026年12月02日 01:07 JST",
+  "updated": "2026年12月02日 06:52 JST",
   "clouds": {
     "azure": [
+      {
+        "title": "Generally Available: Azure Database for MySQL Flexible Server in India South Central",
+        "link": "https://azure.microsoft.com/updates?id=582081",
+        "summary": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
       {
         "title": "Public Preview: PITR Immutability",
         "link": "https://azure.microsoft.com/updates?id=582185",
@@ -191,25 +201,155 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AZURE"
-      },
-      {
-        "title": "Public Preview: Human annotation for agent evaluations in Microsoft Foundry",
-        "link": "https://azure.microsoft.com/updates?id=581358",
-        "summary": "Human annotation for agent evaluations is in public preview in Microsoft Foundry, as announced in the Microsoft IQ launch blog.Reviewers can add ratings, tags, comments, and expected outputs to agent…",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
       }
     ],
     "aws": [
+      {
+        "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+        "summary": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work.…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+        "summary": "Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC)…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Introducing AWS Continuum for software supply chain (Preview)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+        "summary": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+        "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+        "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+        "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "summary": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+        "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+        "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+        "summary": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
       {
         "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
         "summary": "AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Athena powered by DuckDB, now available in preview",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+        "summary": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+        "summary": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+        "summary": "Amazon Redshift now offers the Redshift extension for DuckDB , an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations,…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS announces AI cost governance in AWS Billing and Cost Management",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
+        "summary": "AWS Billing and Cost Management now includes AI cost governance, a free capability that shows your AI spend across Amazon Bedrock, AWS Quick, and Kiro and gives you tools to alert when spend reaches…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AWS"
@@ -235,23 +375,13 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Greenlight (Preview)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
-        "summary": "Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work. It's for builders who…",
+        "title": "AWS Quick Now Consumes Agent Context from AWS Context",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/",
+        "summary": "AWS Quick can now consume agent context from AWS Context, enhancing agentic interactions in Quick with all of your enterprise knowledge. Most organizations use their own terms, phrases, and acronyms…",
         "date": "2026年12月1日",
         "date_iso": "2026-12-01",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Context is now generally available",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
-        "summary": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
@@ -265,141 +395,11 @@
         "tag": "AWS"
       },
       {
-        "title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/",
-        "summary": "​​​​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances are now available in preview for iOS and macOS developers. These instances, built on Apple M6 and M5 Pro chips, deliver performance…",
+        "title": "AWS Greenlight (Preview)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
+        "summary": "Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work. It's for builders who…",
         "date": "2026年12月1日",
         "date_iso": "2026-12-01",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
-        "summary": "Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "​Introducing AWS Continuum for threats (Gated Preview)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
-        "summary": "​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/",
-        "summary": "​​Starting today, new network-optimized Amazon Elastic Compute Cloud (Amazon EC2) C9gn instances, powered by AWS Graviton5 processors, are available in preview. AWS Graviton5 processors are custom…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
-        "summary": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application,…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Interconnect - last mile is now generally available with AT&T",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
-        "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&amp;T. You can now connect your data center, branch office, or colocation facility to AWS through AT&amp;T's…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
-        "summary": "Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EBS now supports multi-Availability Zone volumes",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
-        "summary": "Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
-        "summary": "AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
-        "summary": "AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice,…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
-        "summary": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Transform now supports EBS Adaptive Volumes",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/",
-        "summary": "AWS Transform now supports EBS Adaptive Volumes (gp3a and io2a), which charge you for the storage you use, not for what you provision, from your first day in AWS. When you migrate from…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
-        "summary": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
-        "summary": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "AWS"
@@ -407,21 +407,21 @@
     ],
     "gcp": [
       {
+        "title": "December 01, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
+        "summary": "Virtual Private Cloud Feature General Availability : Service producers can reserve static internal IPv4 or IPv6 addresses from a network attachment's subnet for Private Service Connect interfaces.…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
+      {
         "title": "November 30, 2026",
         "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
         "summary": "Agent Platform Workbench Deprecated End of support for Python 3.10 (legacy) Agent Platform Workbench images Python 3.10 (legacy) Agent Platform Workbench images will reach end of support on December…",
         "date": "2026年11月30日",
         "date_iso": "2026-11-30",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 29, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_29_2026",
-        "summary": "Cortex Framework Deprecated Version 7.1 deprecates the following command and legacy configuration options: Renamed Knowledge Catalog synchronization command : The uv run cortex-kc-sync command is…",
-        "date": "2026年11月29日",
-        "date_iso": "2026-11-29",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "GCP"
