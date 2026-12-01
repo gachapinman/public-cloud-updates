@@ -1,7 +1,17 @@
 {
-  "updated": "2026年12月01日 07:55 JST",
+  "updated": "2026年12月02日 01:07 JST",
   "clouds": {
     "azure": [
+      {
+        "title": "Public Preview: PITR Immutability",
+        "link": "https://azure.microsoft.com/updates?id=582185",
+        "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AZURE"
+      },
       {
         "title": "Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
         "link": "https://azure.microsoft.com/updates?id=582195",
@@ -191,19 +201,119 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AZURE"
-      },
-      {
-        "title": "Generally Available: Agent insights in Microsoft Foundry",
-        "link": "https://azure.microsoft.com/updates?id=581363",
-        "summary": "In Microsoft Foundry, insights analyze agent traces to surface recurring patterns and group related issues.Review an insight and its supporting traces to investigate common failures and decide what…",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
       }
     ],
     "aws": [
+      {
+        "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
+        "summary": "AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Introducing AWS Continuum for agents (Gated Preview)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+        "summary": "Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
+        "summary": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Greenlight (Preview)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
+        "summary": "Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work. It's for builders who…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Context is now generally available",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+        "summary": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
+        "summary": "Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/",
+        "summary": "​​​​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances are now available in preview for iOS and macOS developers. These instances, built on Apple M6 and M5 Pro chips, deliver performance…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+        "summary": "Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "​Introducing AWS Continuum for threats (Gated Preview)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
+        "summary": "​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/",
+        "summary": "​​Starting today, new network-optimized Amazon Elastic Compute Cloud (Amazon EC2) C9gn instances, powered by AWS Graviton5 processors, are available in preview. AWS Graviton5 processors are custom…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+        "summary": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application,…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
       {
         "title": "AWS Interconnect - last mile is now generally available with AT&T",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
@@ -212,6 +322,66 @@
         "date_iso": "2026-12-01",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
+        "summary": "Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon EBS now supports multi-Availability Zone volumes",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
+        "summary": "Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ…",
+        "date": "2026年12月1日",
+        "date_iso": "2026-12-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
+        "summary": "AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects…",
+        "date": "2026年11月30日",
+        "date_iso": "2026-11-30",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+        "summary": "AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice,…",
+        "date": "2026年11月30日",
+        "date_iso": "2026-11-30",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
+        "summary": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly…",
+        "date": "2026年11月30日",
+        "date_iso": "2026-11-30",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Transform now supports EBS Adaptive Volumes",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/",
+        "summary": "AWS Transform now supports EBS Adaptive Volumes (gp3a and io2a), which charge you for the storage you use, not for what you provision, from your first day in AWS. When you migrate from…",
+        "date": "2026年11月30日",
+        "date_iso": "2026-11-30",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
         "tag": "AWS"
       },
       {
@@ -233,179 +403,29 @@
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "AWS"
-      },
-      {
-        "title": "New features for AWS Quick include Kiro integration and a shared license",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
-        "summary": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Find, buy, and pull premium container content on Amazon ECR Public",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
-        "summary": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
-        "summary": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Certificate Manager announces Essentials and Pro plans",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
-        "summary": "Today,&nbsp; AWS Certificate Manager (ACM) &nbsp;announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized…",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
-        "summary": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
-        "summary": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
-        "summary": "Amazon OpenSearch Service now lets you store and search trillion-scale vectors in a single domain, with p90 latency for hot data under 25 ms and recall above 90% for OpenSearch 3.9 and above. With…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
-        "summary": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. Many…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor…",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/",
-        "summary": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
-        "summary": "AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making the datasets in these catalogs queryable using AWS analytics engines and bringing in any…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/",
-        "summary": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
-        "summary": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/",
-        "summary": "Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
-        "summary": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Quick now includes Quick Docs (Preview)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
-        "summary": "AWS Quick now offers Quick Docs in preview, AI-native documents where your team and agents work from first draft to final version in one place. Most work starts with one person and finishes with…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
-        "summary": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
-        "summary": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "November 30, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
+        "summary": "Agent Platform Workbench Deprecated End of support for Python 3.10 (legacy) Agent Platform Workbench images Python 3.10 (legacy) Agent Platform Workbench images will reach end of support on December…",
+        "date": "2026年11月30日",
+        "date_iso": "2026-11-30",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "GCP"
+      },
+      {
+        "title": "November 29, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#November_29_2026",
+        "summary": "Cortex Framework Deprecated Version 7.1 deprecates the following command and legacy configuration options: Renamed Knowledge Catalog synchronization command : The uv run cortex-kc-sync command is…",
+        "date": "2026年11月29日",
+        "date_iso": "2026-11-29",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "GCP"
+      },
       {
         "title": "November 27, 2026",
         "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
@@ -585,29 +605,19 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "GCP"
-      },
-      {
-        "title": "November 08, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_08_2026",
-        "summary": "Cloud Asset Inventory Feature The following resource type is publicly available through the SearchAllResources and SearchAllIamPolicies APIs. Gemini for Google Cloud…",
-        "date": "2026年11月8日",
-        "date_iso": "2026-11-08",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 07, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_07_2026",
-        "summary": "Google SecOps SOAR Announcement Release 6.3.105 is now available for all regions.",
-        "date": "2026年11月7日",
-        "date_iso": "2026-11-07",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "GCP"
       }
     ],
     "oci": [
+      {
+        "title": "IPv6 Support in OC1 for Generative AI",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/ipv6-support.htm",
+        "summary": "",
+        "date": "2026年11月30日",
+        "date_iso": "2026-11-30",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
       {
         "title": "IPv6 Support",
         "link": "https://docs.oracle.com/iaas/releasenotes/oci/ipv6.htm",
@@ -666,6 +676,16 @@
         "date_iso": "2026-11-24",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
+        "title": "ApplyGuardrails API available in Oracle US Government Cloud and Oracle US Defense Cloud",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/ai-guardrails-government.htm",
+        "summary": "",
+        "date": "2026年11月19日",
+        "date_iso": "2026-11-19",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "OCI"
       },
       {
@@ -781,26 +801,6 @@
       {
         "title": "Oracle Cloud Migrations supports ARM migrations for AWS EC2 instances",
         "link": "https://docs.oracle.com/iaas/releasenotes/cloud-migration/ocm_aws_arm_migration.htm",
-        "summary": "",
-        "date": "2026年11月10日",
-        "date_iso": "2026-11-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "OCI"
-      },
-      {
-        "title": "AI-Assisted Queries for Table Hyperlinks",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-ai-table-hyperlink.htm",
-        "summary": "",
-        "date": "2026年11月10日",
-        "date_iso": "2026-11-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "Support Agent-to-Agent (A2A) and MCP Server as Built-in Tools",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-support-mcp-server.htm",
         "summary": "",
         "date": "2026年11月10日",
         "date_iso": "2026-11-10",
