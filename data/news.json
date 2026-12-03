@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月03日 06:35 JST",
+  "updated": "2026年12月03日 11:59 JST",
   "clouds": {
     "azure": [
       {
@@ -245,26 +245,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Ops Agent integrates with Well-Architected optimization",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
-        "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Ops Agent adds constellations for cross-team incident response",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
-        "summary": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
         "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
         "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while…",
@@ -282,6 +262,26 @@
         "date_iso": "2026-12-02",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Ops Agent adds constellations for cross-team incident response",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+        "summary": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Ops Agent integrates with Well-Architected optimization",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+        "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
         "tag": "AWS"
       },
       {
@@ -317,7 +317,17 @@
       {
         "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-        "summary": "AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI…",
+        "summary": "AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated,…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+        "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
         "category": "ai-tag",
@@ -355,29 +365,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
-        "summary": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
-        "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
-        "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source…",
+        "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+        "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
         "category": "ai-tag",
@@ -395,13 +385,23 @@
         "tag": "AWS"
       },
       {
-        "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-        "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and…",
+        "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "summary": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+        "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
         "tag": "AWS"
       }
     ],
@@ -449,7 +449,7 @@
       {
         "title": "November 26, 2026",
         "link": "https://docs.cloud.google.com/release-notes#November_26_2026",
-        "summary": "Managed Service for Apache Airflow Feature Agentic upgrade check is available in Managed Airflow. Before upgrading your environment, you can run an upgrade check in the Google Cloud console to ask…",
+        "summary": "Gemini Other Bug fixes in VS Code Various bug fixes and minor product enhancements. Managed Service for Apache Airflow Feature Agentic upgrade check is available in Managed Airflow. Before upgrading…",
         "date": "2026年11月26日",
         "date_iso": "2026-11-26",
         "category": "ai-tag",
@@ -608,6 +608,16 @@
       }
     ],
     "oci": [
+      {
+        "title": "Watermarking for OCI Generative AI models",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/watermarking.htm",
+        "summary": "",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
       {
         "title": "IPv6 Support in OC1 for Generative AI",
         "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/ipv6-support.htm",
@@ -796,16 +806,6 @@
         "date_iso": "2026-11-10",
         "category": "database-tag",
         "cat_label": "データベース",
-        "tag": "OCI"
-      },
-      {
-        "title": "Oracle Cloud Migrations supports ARM migrations for AWS EC2 instances",
-        "link": "https://docs.oracle.com/iaas/releasenotes/cloud-migration/ocm_aws_arm_migration.htm",
-        "summary": "",
-        "date": "2026年11月10日",
-        "date_iso": "2026-11-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
         "tag": "OCI"
       }
     ]
