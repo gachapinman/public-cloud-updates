@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月04日 13:43 JST",
+  "updated": "2026年12月05日 03:24 JST",
   "clouds": {
     "azure": [
       {
@@ -235,6 +235,16 @@
         "tag": "AWS"
       },
       {
+        "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
+        "summary": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve…",
+        "date": "2026年12月3日",
+        "date_iso": "2026-12-03",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
         "summary": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS…",
@@ -265,16 +275,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Ops Agent adds constellations for cross-team incident response",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
-        "summary": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
         "title": "AWS Ops Agent integrates with Well-Architected optimization",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
         "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.…",
@@ -282,6 +282,16 @@
         "date_iso": "2026-12-02",
         "category": "security-tag",
         "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Ops Agent adds constellations for cross-team incident response",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+        "summary": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -392,16 +402,6 @@
         "date_iso": "2026-12-02",
         "category": "ai-tag",
         "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
-        "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
         "tag": "AWS"
       }
     ],
