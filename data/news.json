@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月05日 03:24 JST",
+  "updated": "2026年12月05日 16:49 JST",
   "clouds": {
     "azure": [
       {
@@ -205,6 +205,16 @@
     ],
     "aws": [
       {
+        "title": "AWS Interconnect - last mile is now generally available with Megaport",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+        "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's…",
+        "date": "2026年12月5日",
+        "date_iso": "2026-12-05",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "AWS Cloud WAN now supports Policy Dry Run",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
         "summary": "AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections,…",
@@ -295,13 +305,23 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
-        "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is…",
+        "title": "AWS CodeDeploy agent now supports macOS",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
+        "summary": "AWS CodeDeploy now supports macOS in CodeDeploy agent version 2.1.2 and later, extending deployment capabilities beyond Linux and Windows. CodeDeploy is a fully managed deployment service that…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+        "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
@@ -312,6 +332,16 @@
         "date_iso": "2026-12-02",
         "category": "database-tag",
         "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+        "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -328,16 +358,6 @@
         "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
         "summary": "AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated,…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-        "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
         "category": "ai-tag",
@@ -383,29 +403,19 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AWS"
-      },
-      {
-        "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
-        "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
-        "summary": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 04, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
+        "summary": "Apigee hybrid Announcement v1.15.12 On December 4, 2026, we released an updated version of the Apigee hybrid software, v1.15.12. For information about upgrading, see Upgrading Apigee hybrid to…",
+        "date": "2026年12月4日",
+        "date_iso": "2026-12-04",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "GCP"
+      },
       {
         "title": "December 03, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
@@ -595,16 +605,6 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "GCP"
-      },
-      {
-        "title": "November 11, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_11_2026",
-        "summary": "Apigee Edge for Public Cloud Announcement On November 11, 2026, we began releasing Edge UI updates for Apigee Edge for Public Cloud. Fixed Bug ID Component Description 392653797, 399185014 Edge UI…",
-        "date": "2026年11月11日",
-        "date_iso": "2026-11-11",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "GCP"
       }
     ],
     "oci": [
@@ -789,6 +789,16 @@
         "tag": "OCI"
       },
       {
+        "title": "OpenSearch version 3.9 support",
+        "link": "https://docs.oracle.com/iaas/releasenotes/search-opensearch/opensearch-v39-support.htm",
+        "summary": "",
+        "date": "2026年11月16日",
+        "date_iso": "2026-11-16",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
         "title": "Customize egress and add mounts in jobs running on compute targets",
         "link": "https://docs.oracle.com/iaas/releasenotes/data-science/egress-mounts-jobs-compute-targets.htm",
         "summary": "",
@@ -796,16 +806,6 @@
         "date_iso": "2026-11-11",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
-        "tag": "OCI"
-      },
-      {
-        "title": "HeatWave: Dedicated MySQL Studio Tab Added and Telemetry Tab Renamed to Logs",
-        "link": "https://docs.oracle.com/iaas/releasenotes/mysql-database/heatwave-mysqlstudio-logs-nav-update.htm",
-        "summary": "",
-        "date": "2026年11月10日",
-        "date_iso": "2026-11-10",
-        "category": "database-tag",
-        "cat_label": "データベース",
         "tag": "OCI"
       }
     ]
