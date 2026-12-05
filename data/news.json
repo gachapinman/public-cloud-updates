@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月05日 21:30 JST",
+  "updated": "2026年12月06日 03:25 JST",
   "clouds": {
     "azure": [
       {
@@ -315,13 +315,13 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-        "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This…",
+        "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+        "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -332,16 +332,6 @@
         "date_iso": "2026-12-02",
         "category": "database-tag",
         "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
-        "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -358,6 +348,16 @@
         "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
         "summary": "AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated,…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+        "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
         "category": "ai-tag",
