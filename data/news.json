@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月06日 21:28 JST",
+  "updated": "2026年12月07日 03:17 JST",
   "clouds": {
     "azure": [
       {
@@ -275,16 +275,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Ops Agent integrates with Well-Architected optimization",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
-        "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
         "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
         "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while…",
@@ -302,6 +292,16 @@
         "date_iso": "2026-12-02",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Ops Agent integrates with Well-Architected optimization",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+        "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
         "tag": "AWS"
       },
       {
