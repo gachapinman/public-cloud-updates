@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月06日 03:25 JST",
+  "updated": "2026年12月06日 16:37 JST",
   "clouds": {
     "azure": [
       {
@@ -215,6 +215,16 @@
         "tag": "AWS"
       },
       {
+        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+        "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical…",
+        "date": "2026年12月5日",
+        "date_iso": "2026-12-05",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "AWS Cloud WAN now supports Policy Dry Run",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
         "summary": "AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections,…",
@@ -315,13 +325,13 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
-        "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is…",
+        "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+        "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
@@ -332,6 +342,16 @@
         "date_iso": "2026-12-02",
         "category": "database-tag",
         "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+        "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -348,16 +368,6 @@
         "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
         "summary": "AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated,…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-        "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
         "category": "ai-tag",
@@ -388,16 +398,6 @@
         "title": "Introducing AWS Continuum for software supply chain (Preview)",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
         "summary": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-        "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
         "category": "ai-tag",
