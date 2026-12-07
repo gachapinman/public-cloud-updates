@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月07日 17:17 JST",
+  "updated": "2026年12月07日 23:04 JST",
   "clouds": {
     "azure": [
       {
@@ -325,13 +325,13 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
-        "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is…",
+        "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+        "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
@@ -342,6 +342,16 @@
         "date_iso": "2026-12-02",
         "category": "database-tag",
         "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+        "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is…",
+        "date": "2026年12月2日",
+        "date_iso": "2026-12-02",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -358,16 +368,6 @@
         "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
         "summary": "AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated,…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-        "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This…",
         "date": "2026年12月2日",
         "date_iso": "2026-12-02",
         "category": "ai-tag",
@@ -406,6 +406,16 @@
       }
     ],
     "gcp": [
+      {
+        "title": "December 07, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
+        "summary": "Application Integration Announcement Template share, unshare, and use permissions require an editor role Starting December 7, 2026, the following roles no longer include the…",
+        "date": "2026年12月7日",
+        "date_iso": "2026-12-07",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "GCP"
+      },
       {
         "title": "December 06, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
@@ -592,16 +602,6 @@
         "summary": "Access Approval Feature Service Usage is generally available ( GA ). Access Transparency Feature Service Usage is generally available ( GA ). Agent Platform Workbench Change 20261114-2130-rc0 Release…",
         "date": "2026年11月14日",
         "date_iso": "2026-11-14",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 13, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_13_2026",
-        "summary": "Access Approval Feature Cloud Quotas is generally available ( GA ). Access Transparency Feature Cloud Quotas is generally available ( GA ). Apigee X Announcement On November 13, 2026, we released an…",
-        "date": "2026年11月13日",
-        "date_iso": "2026-11-13",
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "GCP"
