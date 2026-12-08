@@ -1,7 +1,17 @@
 {
-  "updated": "2026年12月08日 23:49 JST",
+  "updated": "2026年12月09日 06:35 JST",
   "clouds": {
     "azure": [
+      {
+        "title": "Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+        "link": "https://azure.microsoft.com/updates?id=582662",
+        "summary": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
       {
         "title": "Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
         "link": "https://azure.microsoft.com/updates?id=582748",
@@ -191,19 +201,79 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AZURE"
-      },
-      {
-        "title": "Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
-        "link": "https://azure.microsoft.com/updates?id=581323",
-        "summary": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure…",
-        "date": "2026年11月25日",
-        "date_iso": "2026-11-25",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
       }
     ],
     "aws": [
+      {
+        "title": "Amazon Connect Customer supports information extraction for customer emails",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+        "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+        "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+        "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment , allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+        "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the…",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the…",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+        "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can…",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+        "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics updated every minute. With Amazon S3 Tables…",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS HealthOmics now supports flexible accelerator selection",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+        "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a…",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
       {
         "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
@@ -333,79 +403,19 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
-        "summary": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by…",
-        "date": "2026年12月7日",
-        "date_iso": "2026-12-07",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
-        "summary": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while…",
-        "date": "2026年12月7日",
-        "date_iso": "2026-12-07",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Interconnect - last mile is now generally available with Megaport",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
-        "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's…",
-        "date": "2026年12月5日",
-        "date_iso": "2026-12-05",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-        "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical…",
-        "date": "2026年12月5日",
-        "date_iso": "2026-12-05",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Cloud WAN now supports Policy Dry Run",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
-        "summary": "AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections,…",
-        "date": "2026年12月3日",
-        "date_iso": "2026-12-03",
-        "category": "network-tag",
-        "cat_label": "ネットワーク",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Ops Agent code change risk analysis is now generally available",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
-        "summary": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and…",
-        "date": "2026年12月3日",
-        "date_iso": "2026-12-03",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
-        "summary": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them.…",
-        "date": "2026年12月3日",
-        "date_iso": "2026-12-03",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 08, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
+        "summary": "Gemini Enterprise Change Gemini Enterprise: Mobile app renamed to Google Gemini Business In the Google Play Store and the App Store for iPhone, the mobile app changes its name from Google Gemini…",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
       {
         "title": "December 07, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
@@ -595,16 +605,6 @@
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "GCP"
-      },
-      {
-        "title": "November 14, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_14_2026",
-        "summary": "Access Approval Feature Service Usage is generally available ( GA ). Access Transparency Feature Service Usage is generally available ( GA ). Agent Platform Workbench Change 20261114-2130-rc0 Release…",
-        "date": "2026年11月14日",
-        "date_iso": "2026-11-14",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "GCP"
       }
     ],
     "oci": [
@@ -629,16 +629,6 @@
         "tag": "OCI"
       },
       {
-        "title": "IPv6 Support",
-        "link": "https://docs.oracle.com/iaas/releasenotes/oci/ipv6.htm",
-        "summary": "",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "OCI"
-      },
-      {
         "title": "IPv6 Support in OC1 for Generative AI",
         "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/ipv6-support.htm",
         "summary": "",
@@ -646,6 +636,16 @@
         "date_iso": "2026-11-30",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "IPv6 Support",
+        "link": "https://docs.oracle.com/iaas/releasenotes/oci/ipv6.htm",
+        "summary": "",
+        "date": "2026年11月30日",
+        "date_iso": "2026-11-30",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "OCI"
       },
       {
@@ -749,6 +749,16 @@
         "tag": "OCI"
       },
       {
+        "title": "Rolling Upgrade Enhancements",
+        "link": "https://docs.oracle.com/iaas/releasenotes/oracle-cloud-vmware-solution/enhanced-upgrades.htm",
+        "summary": "",
+        "date": "2026年11月17日",
+        "date_iso": "2026-11-17",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
         "title": "Updates to OCI Kubernetes Engine (OKE) cluster add-ons",
         "link": "https://docs.oracle.com/iaas/releasenotes/conteng/conteng-Add-on-release-notes-Oct-2026-Release-Note.htm",
         "summary": "",
@@ -796,16 +806,6 @@
         "date_iso": "2026-11-17",
         "category": "database-tag",
         "cat_label": "データベース",
-        "tag": "OCI"
-      },
-      {
-        "title": "OpenSearch version 3.9 support",
-        "link": "https://docs.oracle.com/iaas/releasenotes/search-opensearch/opensearch-v39-support.htm",
-        "summary": "",
-        "date": "2026年11月16日",
-        "date_iso": "2026-11-16",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
         "tag": "OCI"
       }
     ]
