@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月09日 20:26 JST",
+  "updated": "2026年12月10日 02:14 JST",
   "clouds": {
     "azure": [
       {
@@ -245,6 +245,16 @@
         "tag": "AWS"
       },
       {
+        "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
+        "summary": "Amazon Elastic Container Service (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or name. With this launch,…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon Connect Customer supports information extraction for customer emails",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
         "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer…",
@@ -295,16 +305,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS HealthOmics now supports flexible accelerator selection",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
-        "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
         "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the…",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
         "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can…",
@@ -312,6 +312,16 @@
         "date_iso": "2026-12-08",
         "category": "security-tag",
         "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS HealthOmics now supports flexible accelerator selection",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+        "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a…",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -393,19 +403,19 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AWS"
-      },
-      {
-        "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-        "summary": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 09, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
+        "summary": "BigQuery Feature You can pass BYTES values to the BIT_AND , BIT_OR , and BIT_XOR bitwise aggregate functions. This feature is generally available (GA). Gemini Enterprise Feature Gemini: Gemini Team…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
       {
         "title": "December 08, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
@@ -429,11 +439,21 @@
       {
         "title": "December 06, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
-        "summary": "Google SecOps Feature Log Types and Parsers in Content Hub You can now browse, search, and inspect supported log types and parsers (default, custom, and parser extensions) from the Log Types and…",
+        "summary": "Google SecOps Feature Log Types and Parsers in Content Hub This feature is in public preview. You can now browse, search, and inspect supported log types and parsers (default, custom, and parser…",
         "date": "2026年12月6日",
         "date_iso": "2026-12-06",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
+        "tag": "GCP"
+      },
+      {
+        "title": "December 05, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_05_2026",
+        "summary": "Gemini Enterprise Feature Gemini Enterprise: Oracle NetSuite data store The Oracle NetSuite data store is generally available (GA) in Gemini Enterprise. You can connect Oracle NetSuite to search and…",
+        "date": "2026年12月5日",
+        "date_iso": "2026-12-05",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "GCP"
       },
       {
@@ -584,26 +604,6 @@
         "date_iso": "2026-11-17",
         "category": "ai-tag",
         "cat_label": "AI / ML",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 16, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_16_2026",
-        "summary": "Agent Platform Workbench Change 20261115.00_p0 Release Change Installed latest packages from upstream dependencies. Change JupyterLab extension settings are now prepared when the image is built, so…",
-        "date": "2026年11月16日",
-        "date_iso": "2026-11-16",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 15, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_15_2026",
-        "summary": "Agent Platform Workbench Change 20261115-2230-rc0 Release Change 20261115-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change Installed latest packages from upstream…",
-        "date": "2026年11月15日",
-        "date_iso": "2026-11-15",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
         "tag": "GCP"
       }
     ],
