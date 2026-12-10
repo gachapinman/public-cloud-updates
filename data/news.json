@@ -1,7 +1,17 @@
 {
-  "updated": "2026年12月10日 02:14 JST",
+  "updated": "2026年12月10日 09:22 JST",
   "clouds": {
     "azure": [
+      {
+        "title": "Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+        "link": "https://azure.microsoft.com/updates?id=582477",
+        "summary": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
       {
         "title": "Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
         "link": "https://azure.microsoft.com/updates?id=582662",
@@ -191,19 +201,79 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AZURE"
-      },
-      {
-        "title": "Public Preview: Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in…",
-        "link": "https://azure.microsoft.com/updates?id=581318",
-        "summary": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save…",
-        "date": "2026年11月25日",
-        "date_iso": "2026-11-25",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
       }
     ],
     "aws": [
+      {
+        "title": "You can now talk with AWS Quick (Preview)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+        "summary": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview.&nbsp;This update is built for moments when you need answers and…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+        "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Transform now validates modernized .NET applications (Preview)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+        "summary": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+        "summary": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling.&nbsp;If your…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+        "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+        "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+        "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
       {
         "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
@@ -333,83 +403,13 @@
         "category": "storage-tag",
         "cat_label": "ストレージ",
         "tag": "AWS"
-      },
-      {
-        "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
-        "summary": "Amazon Managed Streaming for Apache Kafka ( Amazon MSK ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "container-tag",
-        "cat_label": "コンテナ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Direct Connect announces new location near Columbus, Ohio",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
-        "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio.&nbsp;From this location, you can establish…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "network-tag",
-        "cat_label": "ネットワーク",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Quick introduces usage datasets for organization-wide observability",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
-        "summary": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick,…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS HealthOmics now supports up to 60K run parameters",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
-        "summary": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS HealthOmics now supports runtime Nextflow configuration",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
-        "summary": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
-        "summary": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Introducing the new Amazon Bedrock console",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
-        "summary": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
       }
     ],
     "gcp": [
       {
         "title": "December 09, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
-        "summary": "BigQuery Feature You can pass BYTES values to the BIT_AND , BIT_OR , and BIT_XOR bitwise aggregate functions. This feature is generally available (GA). Gemini Enterprise Feature Gemini: Gemini Team…",
+        "summary": "BigQuery Feature You can now use stream-to-table joins in continuous queries to analyze data from live event streams against slowly changing dimension tables without building lookup caches or…",
         "date": "2026年12月9日",
         "date_iso": "2026-12-09",
         "category": "ai-tag",
@@ -609,13 +609,43 @@
     ],
     "oci": [
       {
-        "title": "Console AI Availability in 21 Additional Regions",
+        "title": "Console AI Availability in 32 Additional Regions",
         "link": "https://docs.oracle.com/iaas/releasenotes/console/consoleai-availability-dec-2026.htm",
+        "summary": "",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "Autoscaling for OCI Database with PostgreSQL",
+        "link": "https://docs.oracle.com/iaas/releasenotes/postgresql/autoscaling.htm",
+        "summary": "",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "OCI"
+      },
+      {
+        "title": "Add Topic Management to OCI Generative AI Guardrails",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/topic-management.htm",
         "summary": "",
         "date": "2026年12月8日",
         "date_iso": "2026-12-08",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "New Autonomous Recovery Service database backup dashboard",
+        "link": "https://docs.oracle.com/iaas/releasenotes/recovery-service/analytics-dashboard.htm",
+        "summary": "",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "database-tag",
+        "cat_label": "データベース",
         "tag": "OCI"
       },
       {
@@ -749,16 +779,6 @@
         "tag": "OCI"
       },
       {
-        "title": "Rolling Upgrade Enhancements",
-        "link": "https://docs.oracle.com/iaas/releasenotes/oracle-cloud-vmware-solution/enhanced-upgrades.htm",
-        "summary": "",
-        "date": "2026年11月17日",
-        "date_iso": "2026-11-17",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "OCI"
-      },
-      {
         "title": "Updates to OCI Kubernetes Engine (OKE) cluster add-ons",
         "link": "https://docs.oracle.com/iaas/releasenotes/conteng/conteng-Add-on-release-notes-Oct-2026-Release-Note.htm",
         "summary": "",
@@ -786,26 +806,6 @@
         "date_iso": "2026-11-17",
         "category": "security-tag",
         "cat_label": "セキュリティ",
-        "tag": "OCI"
-      },
-      {
-        "title": "Oracle Autonomous AI Vector Databases",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-vec-db.htm",
-        "summary": "",
-        "date": "2026年11月17日",
-        "date_iso": "2026-11-17",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "Update for Oracle-Managed Heterogeneous Connectivity Database Links",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-update-db-link.htm",
-        "summary": "",
-        "date": "2026年11月17日",
-        "date_iso": "2026-11-17",
-        "category": "database-tag",
-        "cat_label": "データベース",
         "tag": "OCI"
       }
     ]
