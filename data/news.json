@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月10日 09:22 JST",
+  "updated": "2026年12月10日 23:29 JST",
   "clouds": {
     "azure": [
       {
@@ -375,16 +375,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the…",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
-        "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
         "title": "AWS HealthOmics now supports flexible accelerator selection",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
         "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a…",
@@ -392,6 +382,16 @@
         "date_iso": "2026-12-08",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the…",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+        "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can…",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
         "tag": "AWS"
       },
       {
@@ -407,13 +407,23 @@
     ],
     "gcp": [
       {
-        "title": "December 09, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
-        "summary": "BigQuery Feature You can now use stream-to-table joins in continuous queries to analyze data from live event streams against slowly changing dimension tables without building lookup caches or…",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
+        "title": "December 10, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
+        "summary": "Compute Engine Feature Generally available : The A4 machine series supports Hyperdisk Throughput, offering up to 10,000 MiB/s of throughput and 40,000 IOPS. For more information, see About Hyperdisk…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
+      {
+        "title": "December 09, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
+        "summary": "Apigee hybrid Announcement v1.16.16 On December 9, 2026, we released an updated version of the Apigee hybrid software, v1.16.16. For information about upgrading, see Upgrading Apigee hybrid to…",
+        "date": "2026年12月9日",
+        "date_iso": "2026-12-09",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "GCP"
       },
       {
@@ -594,16 +604,6 @@
         "date_iso": "2026-11-18",
         "category": "network-tag",
         "cat_label": "ネットワーク",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 17, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_17_2026",
-        "summary": "Access Context Manager Feature Extended session length for Workforce Identity Federation is generally available (GA) for OAuth apps owned by Google Cloud projects. You can configure sessions that…",
-        "date": "2026年11月17日",
-        "date_iso": "2026-11-17",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
         "tag": "GCP"
       }
     ],
