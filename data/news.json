@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月10日 23:29 JST",
+  "updated": "2026年12月11日 03:48 JST",
   "clouds": {
     "azure": [
       {
@@ -375,16 +375,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS HealthOmics now supports flexible accelerator selection",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
-        "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
         "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the…",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
         "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can…",
@@ -392,6 +382,16 @@
         "date_iso": "2026-12-08",
         "category": "security-tag",
         "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS HealthOmics now supports flexible accelerator selection",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+        "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of&nbsp;resource requirements for a task, rather than a…",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
@@ -409,11 +409,11 @@
       {
         "title": "December 10, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
-        "summary": "Compute Engine Feature Generally available : The A4 machine series supports Hyperdisk Throughput, offering up to 10,000 MiB/s of throughput and 40,000 IOPS. For more information, see About Hyperdisk…",
+        "summary": "Apigee Edge for Public Cloud Announcement On December 10, 2026, Apigee began releasing Edge UI updates for Apigee Edge for Public Cloud. Fixed Bug ID Component Description 514281276 Edge UI Fixed an…",
         "date": "2026年12月10日",
         "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "GCP"
       },
       {
@@ -609,6 +609,46 @@
     ],
     "oci": [
       {
+        "title": "Select AI Guardrails",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-12-selectai-guardrails.htm",
+        "summary": "",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "Select AI for Python 1.5",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-12-selectai-python.htm",
+        "summary": "",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "Oracle APEX 26.2",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-12-oracleapex-26ai.htm",
+        "summary": "",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
+        "title": "External Authentication Support for MCP Server",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-12-extauth-support-mcp.htm",
+        "summary": "",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "OCI"
+      },
+      {
         "title": "Console AI Availability in 32 Additional Regions",
         "link": "https://docs.oracle.com/iaas/releasenotes/console/consoleai-availability-dec-2026.htm",
         "summary": "",
@@ -679,26 +719,6 @@
         "tag": "OCI"
       },
       {
-        "title": "Ability to choose Autonomous Recovery Service as the backup destination in Oracle Database@Azure",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-dedicated/adbd-recovery-service.htm",
-        "summary": "",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "OCI"
-      },
-      {
-        "title": "TP and TPURGENT Services for Autonomous AI Lakehouse",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-dedicated/adbd-services-lakehouse.htm",
-        "summary": "",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
         "title": "Retain backups after database termination",
         "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-retain-backup.htm",
         "summary": "",
@@ -711,6 +731,26 @@
       {
         "title": "Semantic Context for Select AI",
         "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-semantic-select-ai.htm",
+        "summary": "",
+        "date": "2026年11月24日",
+        "date_iso": "2026-11-24",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "OCI"
+      },
+      {
+        "title": "Ability to choose Autonomous Recovery Service as the backup destination in Oracle Database@Azure",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-dedicated/adbd-recovery-service.htm",
+        "summary": "",
+        "date": "2026年11月24日",
+        "date_iso": "2026-11-24",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "OCI"
+      },
+      {
+        "title": "TP and TPURGENT Services for Autonomous AI Lakehouse",
+        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-dedicated/adbd-services-lakehouse.htm",
         "summary": "",
         "date": "2026年11月24日",
         "date_iso": "2026-11-24",
@@ -766,46 +806,6 @@
         "date_iso": "2026-11-18",
         "category": "database-tag",
         "cat_label": "データベース",
-        "tag": "OCI"
-      },
-      {
-        "title": "Policy-based file system tiering with Object Storage",
-        "link": "https://docs.oracle.com/iaas/releasenotes/lustre/object-tiering.htm",
-        "summary": "",
-        "date": "2026年11月18日",
-        "date_iso": "2026-11-18",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "OCI"
-      },
-      {
-        "title": "Updates to OCI Kubernetes Engine (OKE) cluster add-ons",
-        "link": "https://docs.oracle.com/iaas/releasenotes/conteng/conteng-Add-on-release-notes-Oct-2026-Release-Note.htm",
-        "summary": "",
-        "date": "2026年11月17日",
-        "date_iso": "2026-11-17",
-        "category": "container-tag",
-        "cat_label": "コンテナ",
-        "tag": "OCI"
-      },
-      {
-        "title": "Support for Kubernetes version 1.37.1",
-        "link": "https://docs.oracle.com/iaas/releasenotes/conteng/conteng-K8s-1-37-1-support.htm",
-        "summary": "",
-        "date": "2026年11月17日",
-        "date_iso": "2026-11-17",
-        "category": "container-tag",
-        "cat_label": "コンテナ",
-        "tag": "OCI"
-      },
-      {
-        "title": "Oracle Critical Security Patch Update (CSPU) November 2026 for Oracle Java SE",
-        "link": "https://docs.oracle.com/iaas/releasenotes/java-management/jdk-cspu-november-2026.htm",
-        "summary": "",
-        "date": "2026年11月17日",
-        "date_iso": "2026-11-17",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
         "tag": "OCI"
       }
     ]
