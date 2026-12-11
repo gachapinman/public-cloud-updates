@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月12日 00:09 JST",
+  "updated": "2026年12月12日 05:00 JST",
   "clouds": {
     "azure": [
       {
@@ -205,6 +205,36 @@
     ],
     "aws": [
       {
+        "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+        "summary": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an…",
+        "date": "2026年12月12日",
+        "date_iso": "2026-12-12",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon S3 Vectors now supports server access logging",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+        "summary": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including…",
+        "date": "2026年12月11日",
+        "date_iso": "2026-12-11",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+        "summary": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability…",
+        "date": "2026年12月11日",
+        "date_iso": "2026-12-11",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
         "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain…",
@@ -265,26 +295,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-        "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
         "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
         "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered…",
@@ -305,6 +315,26 @@
         "tag": "AWS"
       },
       {
+        "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+        "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
         "summary": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect…",
@@ -312,6 +342,16 @@
         "date_iso": "2026-12-10",
         "category": "network-tag",
         "cat_label": "ネットワーク",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS CloudFormation now supports organization-wide private type sharing",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
+        "summary": "AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account.…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
@@ -355,16 +395,6 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Direct Connect announces maintenance signaling BGP communities",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
-        "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect…",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
         "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
         "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included…",
@@ -373,39 +403,19 @@
         "category": "database-tag",
         "cat_label": "データベース",
         "tag": "AWS"
-      },
-      {
-        "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
-        "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically…",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
-        "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental…",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Account Resolution Center is now available in AWS Support",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
-        "summary": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously,&nbsp;customers with restricted account access completed verification or recovery through…",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 11, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
+        "summary": "Apigee Edge for Public Cloud Announcement Emergency maintenance of Management/Control Plane for Apigee Edge for Public Cloud on December 11, 2026. Emergency maintenance of Management/Control Plane…",
+        "date": "2026年12月11日",
+        "date_iso": "2026-12-11",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
       {
         "title": "December 10, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
@@ -595,29 +605,9 @@
         "category": "security-tag",
         "cat_label": "セキュリティ",
         "tag": "GCP"
-      },
-      {
-        "title": "November 18, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_18_2026",
-        "summary": "API Gateway Feature Model routers can route to Google API endpoints on different hosts A model router can now reference Google API backends on different hosts, for example the global…",
-        "date": "2026年11月18日",
-        "date_iso": "2026-11-18",
-        "category": "network-tag",
-        "cat_label": "ネットワーク",
-        "tag": "GCP"
       }
     ],
     "oci": [
-      {
-        "title": "AI functionality supported by GoldenGate and Integration 3",
-        "link": "https://docs.oracle.com/iaas/releasenotes/more-resources/ai-ref-gg-int3.htm",
-        "summary": "",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
       {
         "title": "Audit Collection Management for Target Database Groups in Oracle Data Safe",
         "link": "https://docs.oracle.com/iaas/releasenotes/data-safe/audit-collection.htm",
@@ -696,6 +686,16 @@
         "date_iso": "2026-12-10",
         "category": "security-tag",
         "cat_label": "セキュリティ",
+        "tag": "OCI"
+      },
+      {
+        "title": "AI functionality supported by GoldenGate and Integration 3",
+        "link": "https://docs.oracle.com/iaas/releasenotes/more-resources/ai-ref-gg-int3.htm",
+        "summary": "",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "OCI"
       },
       {
