@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月12日 05:00 JST",
+  "updated": "2026年12月12日 11:53 JST",
   "clouds": {
     "azure": [
       {
@@ -205,6 +205,26 @@
     ],
     "aws": [
       {
+        "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+        "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2…",
+        "date": "2026年12月12日",
+        "date_iso": "2026-12-12",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+        "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your…",
+        "date": "2026年12月12日",
+        "date_iso": "2026-12-12",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
         "summary": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an…",
@@ -228,6 +248,26 @@
         "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
         "summary": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability…",
+        "date": "2026年12月11日",
+        "date_iso": "2026-12-11",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+        "summary": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises…",
+        "date": "2026年12月11日",
+        "date_iso": "2026-12-11",
+        "category": "network-tag",
+        "cat_label": "ネットワーク",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+        "summary": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account.…",
         "date": "2026年12月11日",
         "date_iso": "2026-12-11",
         "category": "security-tag",
@@ -295,6 +335,36 @@
         "tag": "AWS"
       },
       {
+        "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+        "summary": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which…",
+        "date": "2026年12月11日",
+        "date_iso": "2026-12-11",
+        "category": "network-tag",
+        "cat_label": "ネットワーク",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+        "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs…",
+        "date": "2026年12月10日",
+        "date_iso": "2026-12-10",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
         "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered…",
@@ -315,19 +385,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-        "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-        "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace,…",
+        "title": "AWS HealthOmics now supports G7 and G7e instances",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
+        "summary": "AWS HealthOmics now supports G7 and G7e instances, powered by NVIDIA RTX PRO 4500 and RTX PRO 6000 Blackwell Server Edition GPUs, respectively. Compared with G6 instances, G7 instances provide more…",
         "date": "2026年12月10日",
         "date_iso": "2026-12-10",
         "category": "compute-tag",
@@ -342,66 +402,6 @@
         "date_iso": "2026-12-10",
         "category": "network-tag",
         "cat_label": "ネットワーク",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS CloudFormation now supports organization-wide private type sharing",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
-        "summary": "AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account.…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "You can now talk with AWS Quick (Preview)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
-        "summary": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview.&nbsp;This update is built for moments when you need answers and…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
-        "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Transform now validates modernized .NET applications (Preview)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
-        "summary": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running…",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
-        "summary": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling.&nbsp;If your…",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
-        "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included…",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
-        "category": "database-tag",
-        "cat_label": "データベース",
         "tag": "AWS"
       }
     ],
@@ -719,6 +719,16 @@
         "tag": "OCI"
       },
       {
+        "title": "IoT Platform cost guidance and security updates",
+        "link": "https://docs.oracle.com/iaas/releasenotes/internet-of-things/update-12082026.htm",
+        "summary": "",
+        "date": "2026年12月8日",
+        "date_iso": "2026-12-08",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "OCI"
+      },
+      {
         "title": "Add Topic Management to OCI Generative AI Guardrails",
         "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/topic-management.htm",
         "summary": "",
@@ -791,16 +801,6 @@
       {
         "title": "Retain backups after database termination",
         "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-retain-backup.htm",
-        "summary": "",
-        "date": "2026年11月24日",
-        "date_iso": "2026-11-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "Semantic Context for Select AI",
-        "link": "https://docs.oracle.com/iaas/releasenotes/autonomous-database-serverless/2026-11-semantic-select-ai.htm",
         "summary": "",
         "date": "2026年11月24日",
         "date_iso": "2026-11-24",
