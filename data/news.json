@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月21日 00:27 JST",
+  "updated": "2026年12月21日 14:43 JST",
   "clouds": {
     "azure": [
       {
@@ -295,6 +295,16 @@
         "tag": "AWS"
       },
       {
+        "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+        "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon VPC IPAM policies now support Network Load Balancers",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
         "summary": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally…",
@@ -315,9 +325,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-        "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a…",
+        "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+        "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public…",
         "date": "2026年12月18日",
         "date_iso": "2026-12-18",
         "category": "ai-tag",
@@ -325,9 +335,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-        "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public…",
+        "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+        "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less,…",
         "date": "2026年12月18日",
         "date_iso": "2026-12-18",
         "category": "ai-tag",
@@ -342,16 +352,6 @@
         "date_iso": "2026-12-18",
         "category": "security-tag",
         "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
-        "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less,…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
