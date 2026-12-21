@@ -1,7 +1,27 @@
 {
-  "updated": "2026年12月21日 20:05 JST",
+  "updated": "2026年12月22日 04:29 JST",
   "clouds": {
     "azure": [
+      {
+        "title": "Generally Available: Vector data type support in mssql-python",
+        "link": "https://azure.microsoft.com/updates?id=583697",
+        "summary": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
+      {
+        "title": "Generally Available: Vector data type support in tedious for Node.js",
+        "link": "https://azure.microsoft.com/updates?id=583702",
+        "summary": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AZURE"
+      },
       {
         "title": "Generally Available: Azure Databricks Private network gateway",
         "link": "https://azure.microsoft.com/updates?id=583590",
@@ -181,33 +201,43 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AZURE"
-      },
-      {
-        "title": "Public Preview: IPv6 support for Azure Storage",
-        "link": "https://azure.microsoft.com/updates?id=582247",
-        "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AZURE"
-      },
-      {
-        "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and…",
-        "link": "https://azure.microsoft.com/updates?id=582307",
-        "summary": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance,…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
       }
     ],
     "aws": [
       {
+        "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+        "summary": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+        "summary": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
         "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
         "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control…",
+        "date": "2026年12月19日",
+        "date_iso": "2026-12-19",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/",
+        "summary": "AWS Payment Cryptography is now available in the Asia Pacific (New Zealand) Region, expanding the service's global footprint. Customers with latency-sensitive payment applications can now build,…",
         "date": "2026年12月19日",
         "date_iso": "2026-12-19",
         "category": "ai-tag",
@@ -335,6 +365,16 @@
         "tag": "AWS"
       },
       {
+        "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+        "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the…",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
         "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
         "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less,…",
@@ -345,9 +385,9 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS WAF introduces granular IP category labels for anonymization sources",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
-        "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the…",
+        "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+        "summary": "AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory…",
         "date": "2026年12月18日",
         "date_iso": "2026-12-18",
         "category": "security-tag",
@@ -363,49 +403,29 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AWS"
-      },
-      {
-        "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-        "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
-        "summary": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
-        "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-        "summary": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences.…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 21, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
+        "summary": "Backup and DR Feature You can configure custom backup labels on individual backup rules in a backup plan to organize, track, and filter backups by schedule or policy. For more information, see Backup…",
+        "date": "2026年12月21日",
+        "date_iso": "2026-12-21",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "GCP"
+      },
+      {
+        "title": "December 19, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_19_2026",
+        "summary": "Dataproc Metastore Security Google Cloud addressed CVE-2026-85269 , an unauthenticated remote code execution vulnerability in Dataproc Metastore versions 2.3.6 and 3.1.2 . Unsafe Kryo deserialization…",
+        "date": "2026年12月19日",
+        "date_iso": "2026-12-19",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "GCP"
+      },
       {
         "title": "December 18, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
@@ -585,37 +605,37 @@
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "GCP"
-      },
-      {
-        "title": "November 30, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
-        "summary": "Agent Platform Workbench Change 20261130-2130-rc0 Release Change Installed latest packages from upstream dependencies. Change The Dataproc JupyterLab plugin is now turned off on instances whose…",
-        "date": "2026年11月30日",
-        "date_iso": "2026-11-30",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "GCP"
-      },
-      {
-        "title": "November 27, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
-        "summary": "Database Center Feature Database Center supports Memorystore for Valkey ( Preview ) with the following capabilities: Resource inventory monitoring, including filtering your Memorystore for Valkey…",
-        "date": "2026年11月27日",
-        "date_iso": "2026-11-27",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "GCP"
       }
     ],
     "oci": [
       {
-        "title": "Smart model router adds more ways to select regions for model calls",
-        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/smart-model-router-preferred-regions.htm",
+        "title": "Device Data FHIR Service adds conditional updates, collection Bundles, and resource validation",
+        "link": "https://docs.oracle.com/iaas/releasenotes/device-data-fhir/conditional-updates-collection-bundles.htm",
         "summary": "",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "network-tag",
-        "cat_label": "ネットワーク",
+        "date": "2026年12月21日",
+        "date_iso": "2026-12-21",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
+        "title": "Support for Kubernetes version 1.36.6",
+        "link": "https://docs.oracle.com/iaas/releasenotes/conteng/conteng-K8s-1-36-6-support.htm",
+        "summary": "",
+        "date": "2026年12月21日",
+        "date_iso": "2026-12-21",
+        "category": "container-tag",
+        "cat_label": "コンテナ",
+        "tag": "OCI"
+      },
+      {
+        "title": "Support for Kubernetes version 1.35.10",
+        "link": "https://docs.oracle.com/iaas/releasenotes/conteng/conteng-K8s-1-35-10-support.htm",
+        "summary": "",
+        "date": "2026年12月21日",
+        "date_iso": "2026-12-21",
+        "category": "container-tag",
+        "cat_label": "コンテナ",
         "tag": "OCI"
       },
       {
@@ -626,6 +646,16 @@
         "date_iso": "2026-12-18",
         "category": "container-tag",
         "cat_label": "コンテナ",
+        "tag": "OCI"
+      },
+      {
+        "title": "Smart model router adds more ways to select regions for model calls",
+        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/smart-model-router-preferred-regions.htm",
+        "summary": "",
+        "date": "2026年12月18日",
+        "date_iso": "2026-12-18",
+        "category": "network-tag",
+        "cat_label": "ネットワーク",
         "tag": "OCI"
       },
       {
@@ -676,6 +706,16 @@
         "date_iso": "2026-12-15",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
+        "title": "Oracle Cloud Universal Credits now available for eligible Cloud services",
+        "link": "https://docs.oracle.com/iaas/releasenotes/billing/oracle-cloud-universal-credits-for-eligible-oracle-cloud-services.htm",
+        "summary": "",
+        "date": "2026年12月14日",
+        "date_iso": "2026-12-14",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "OCI"
       },
       {
@@ -739,11 +779,11 @@
         "tag": "OCI"
       },
       {
-        "title": "Oracle Cloud Universal Credits now available for eligible Cloud services",
-        "link": "https://docs.oracle.com/iaas/releasenotes/billing/oracle-cloud-universal-credits-for-eligible-oracle-cloud-services.htm",
+        "title": "New features in GoldenGate now available",
+        "link": "https://docs.oracle.com/iaas/releasenotes/goldengate/aicat.htm",
         "summary": "",
-        "date": "2026年12月14日",
-        "date_iso": "2026-12-14",
+        "date": "2026年12月11日",
+        "date_iso": "2026-12-11",
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "OCI"
@@ -766,46 +806,6 @@
         "date_iso": "2026-12-11",
         "category": "ai-tag",
         "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "New features in GoldenGate now available",
-        "link": "https://docs.oracle.com/iaas/releasenotes/goldengate/aicat.htm",
-        "summary": "",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "Persistent file storage supports all hosted deployment replicas",
-        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/persistent-file-storage-all-replicas.htm",
-        "summary": "",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "OCI"
-      },
-      {
-        "title": "Audit Collection Management for Target Database Groups in Oracle Data Safe",
-        "link": "https://docs.oracle.com/iaas/releasenotes/data-safe/audit-collection.htm",
-        "summary": "",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "OCI"
-      },
-      {
-        "title": "Option to Override Audit Policy Conditions During a Security Policy Deployment in Oracle Data Safe",
-        "link": "https://docs.oracle.com/iaas/releasenotes/data-safe/override-audit-policy-group.htm",
-        "summary": "",
-        "date": "2026年12月10日",
-        "date_iso": "2026-12-10",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
         "tag": "OCI"
       }
     ]
