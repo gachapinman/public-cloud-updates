@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月22日 04:29 JST",
+  "updated": "2026年12月22日 15:45 JST",
   "clouds": {
     "azure": [
       {
@@ -205,6 +205,66 @@
     ],
     "aws": [
       {
+        "title": "Amazon VPC now supports custom rule limits for individual security groups",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+        "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+        "summary": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+        "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East)…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+        "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+        "summary": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+        "summary": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
         "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
         "summary": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so…",
@@ -220,6 +280,56 @@
         "summary": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers…",
         "date": "2026年12月22日",
         "date_iso": "2026-12-22",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+        "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+        "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+        "summary": "AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your…",
+        "date": "2026年12月21日",
+        "date_iso": "2026-12-21",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon SQS now supports up to 100 message attributes",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+        "summary": "Amazon Simple Queue Service (Amazon SQS) now supports up to 100 message attributes per message, increased from 10, so you can attach richer metadata to messages sent to your standard and FIFO queues.…",
+        "date": "2026年12月21日",
+        "date_iso": "2026-12-21",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
+        "summary": "Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop…",
+        "date": "2026年12月21日",
+        "date_iso": "2026-12-21",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "AWS"
@@ -293,127 +403,17 @@
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "AWS"
-      },
-      {
-        "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
-        "summary": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest…",
-        "date": "2026年12月19日",
-        "date_iso": "2026-12-19",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
-        "summary": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get…",
-        "date": "2026年12月19日",
-        "date_iso": "2026-12-19",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
-        "summary": "Amazon Relational Database Service (Amazon RDS) for Db2&nbsp;now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and&nbsp;later.​ ​​​You can upgrade by modifying the DB instance…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-        "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon VPC IPAM policies now support Network Load Balancers",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
-        "summary": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Interconnect - last mile launches partner discovery service",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
-        "summary": "Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-        "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS WAF introduces granular IP category labels for anonymization sources",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
-        "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
-        "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less,…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
-        "summary": "AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
-        "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on…",
-        "date": "2026年12月18日",
-        "date_iso": "2026-12-18",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
       }
     ],
     "gcp": [
       {
         "title": "December 21, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
-        "summary": "Backup and DR Feature You can configure custom backup labels on individual backup rules in a backup plan to organize, track, and filter backups by schedule or policy. For more information, see Backup…",
+        "summary": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available ( GA ) with the following updates: Online (blocking) training is enabled by default (…",
         "date": "2026年12月21日",
         "date_iso": "2026-12-21",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "GCP"
       },
       {
@@ -609,11 +609,11 @@
     ],
     "oci": [
       {
-        "title": "Device Data FHIR Service adds conditional updates, collection Bundles, and resource validation",
-        "link": "https://docs.oracle.com/iaas/releasenotes/device-data-fhir/conditional-updates-collection-bundles.htm",
+        "title": "OCI Cache Supports Valkey 9.2 Cache Engine Version",
+        "link": "https://docs.oracle.com/iaas/releasenotes/oci-cache/dec2026-valkey-9-2-support.htm",
         "summary": "",
-        "date": "2026年12月21日",
-        "date_iso": "2026-12-21",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "OCI"
@@ -636,6 +636,16 @@
         "date_iso": "2026-12-21",
         "category": "container-tag",
         "cat_label": "コンテナ",
+        "tag": "OCI"
+      },
+      {
+        "title": "Device Data FHIR Service adds conditional updates, collection Bundles, and resource validation",
+        "link": "https://docs.oracle.com/iaas/releasenotes/device-data-fhir/conditional-updates-collection-bundles.htm",
+        "summary": "",
+        "date": "2026年12月21日",
+        "date_iso": "2026-12-21",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "OCI"
       },
       {
@@ -791,16 +801,6 @@
       {
         "title": "Use wildcard domains for sandbox networking",
         "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/sandbox-networking-wildcards.htm",
-        "summary": "",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "New tutorial: Deploy a LiteLLM gateway on OCI Generative AI",
-        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/deploy-litellm-tutorial.htm",
         "summary": "",
         "date": "2026年12月11日",
         "date_iso": "2026-12-11",
