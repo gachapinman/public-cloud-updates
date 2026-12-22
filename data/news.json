@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月22日 19:40 JST",
+  "updated": "2026年12月23日 02:16 JST",
   "clouds": {
     "azure": [
       {
@@ -407,6 +407,16 @@
     ],
     "gcp": [
       {
+        "title": "December 22, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_22_2026",
+        "summary": "SAP on Google Cloud Announcement Post-quantum cryptography (PQC) support for data in transit Post-quantum cryptography (PQC) support for TLS connections is available to protect data in transit…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
+      {
         "title": "December 21, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
         "summary": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available ( GA ) with the following updates: Online (blocking) training is enabled by default (…",
@@ -595,19 +605,19 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "GCP"
-      },
-      {
-        "title": "December 01, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
-        "summary": "Agent Platform Workbench Change 20261201-2230-rc0 Release Change 20261201-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change Installed latest packages from upstream…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "GCP"
       }
     ],
     "oci": [
+      {
+        "title": "Advanced URL Filtering for Network Firewall",
+        "link": "https://docs.oracle.com/iaas/releasenotes/network-firewall/advanced-url-filtering.htm",
+        "summary": "",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "network-tag",
+        "cat_label": "ネットワーク",
+        "tag": "OCI"
+      },
       {
         "title": "OCI Cache Supports Valkey 9.2 Cache Engine Version",
         "link": "https://docs.oracle.com/iaas/releasenotes/oci-cache/dec2026-valkey-9-2-support.htm",
@@ -791,16 +801,6 @@
       {
         "title": "New features in GoldenGate now available",
         "link": "https://docs.oracle.com/iaas/releasenotes/goldengate/aicat.htm",
-        "summary": "",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "Use wildcard domains for sandbox networking",
-        "link": "https://docs.oracle.com/iaas/releasenotes/generative-ai/sandbox-networking-wildcards.htm",
         "summary": "",
         "date": "2026年12月11日",
         "date_iso": "2026-12-11",
