@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月23日 19:44 JST",
+  "updated": "2026年12月24日 01:52 JST",
   "clouds": {
     "azure": [
       {
@@ -407,6 +407,16 @@
     ],
     "gcp": [
       {
+        "title": "December 23, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_23_2026",
+        "summary": "Cloud Data Fusion Feature Cloud Data Fusion version 6.11.2 is generally available ( GA ) and fixes critical security vulnerabilities. For upgrade instructions, see Manage version upgrades for…",
+        "date": "2026年12月23日",
+        "date_iso": "2026-12-23",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
+      {
         "title": "December 22, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_22_2026",
         "summary": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available ( GA ) with the following updates: Online (blocking) training is enabled by default (…",
@@ -592,16 +602,6 @@
         "summary": "Agent Platform Workbench Deprecated Gemini CLI removed from Agent Platform Workbench images The legacy Gemini CLI and its JupyterLab launcher extension have been removed from new Agent Platform…",
         "date": "2026年12月3日",
         "date_iso": "2026-12-03",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "GCP"
-      },
-      {
-        "title": "December 02, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
-        "summary": "API Gateway Feature API Gateway agent skills API Gateway agent skills are available in the public google/skills repository: api-gateway-openapi-spec-authoring ,…",
-        "date": "2026年12月2日",
-        "date_iso": "2026-12-02",
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "GCP"
