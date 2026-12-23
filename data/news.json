@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月23日 02:16 JST",
+  "updated": "2026年12月23日 15:02 JST",
   "clouds": {
     "azure": [
       {
@@ -205,6 +205,76 @@
     ],
     "aws": [
       {
+        "title": "AWS Account Management now supports self-service account reopening",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+        "summary": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the…",
+        "date": "2026年12月23日",
+        "date_iso": "2026-12-23",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+        "summary": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia,…",
+        "date": "2026年12月23日",
+        "date_iso": "2026-12-23",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Cognito now supports shared managed login branding",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+        "summary": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add…",
+        "date": "2026年12月23日",
+        "date_iso": "2026-12-23",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+        "summary": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means…",
+        "date": "2026年12月23日",
+        "date_iso": "2026-12-23",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and…",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+        "summary": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended…",
+        "date": "2026年12月23日",
+        "date_iso": "2026-12-23",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+        "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Organizations now protects primary email with multi-party approval",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+        "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address,…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon VPC now supports custom rule limits for individual security groups",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
         "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different…",
@@ -222,6 +292,16 @@
         "date_iso": "2026-12-22",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+        "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF,…",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
         "tag": "AWS"
       },
       {
@@ -323,93 +403,13 @@
         "category": "compute-tag",
         "cat_label": "コンピューティング",
         "tag": "AWS"
-      },
-      {
-        "title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
-        "summary": "Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop…",
-        "date": "2026年12月21日",
-        "date_iso": "2026-12-21",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-        "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control…",
-        "date": "2026年12月19日",
-        "date_iso": "2026-12-19",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/",
-        "summary": "AWS Payment Cryptography is now available in the Asia Pacific (New Zealand) Region, expanding the service's global footprint. Customers with latency-sensitive payment applications can now build,…",
-        "date": "2026年12月19日",
-        "date_iso": "2026-12-19",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-        "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions…",
-        "date": "2026年12月19日",
-        "date_iso": "2026-12-19",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-        "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the…",
-        "date": "2026年12月19日",
-        "date_iso": "2026-12-19",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
-        "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x…",
-        "date": "2026年12月19日",
-        "date_iso": "2026-12-19",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 G7 instances now available in additional Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
-        "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada…",
-        "date": "2026年12月19日",
-        "date_iso": "2026-12-19",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Lambda durable functions now supports stopping executions in bulk",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
-        "summary": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of…",
-        "date": "2026年12月19日",
-        "date_iso": "2026-12-19",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
       }
     ],
     "gcp": [
       {
         "title": "December 22, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_22_2026",
-        "summary": "SAP on Google Cloud Announcement Post-quantum cryptography (PQC) support for data in transit Post-quantum cryptography (PQC) support for TLS connections is available to protect data in transit…",
+        "summary": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available ( GA ) with the following updates: Online (blocking) training is enabled by default (…",
         "date": "2026年12月22日",
         "date_iso": "2026-12-22",
         "category": "ai-tag",
@@ -419,7 +419,7 @@
       {
         "title": "December 21, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
-        "summary": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available ( GA ) with the following updates: Online (blocking) training is enabled by default (…",
+        "summary": "App Engine flexible environment Node.js Security The following runtime language contains important security updates: Node.js 26 : 26.15.1 Take immediate action by rebuilding and redeploying your…",
         "date": "2026年12月21日",
         "date_iso": "2026-12-21",
         "category": "ai-tag",
@@ -609,6 +609,16 @@
     ],
     "oci": [
       {
+        "title": "Deliver messages in order with FIFO queues",
+        "link": "https://docs.oracle.com/iaas/releasenotes/queue/fifo-queues.htm",
+        "summary": "",
+        "date": "2026年12月22日",
+        "date_iso": "2026-12-22",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "OCI"
+      },
+      {
         "title": "Advanced URL Filtering for Network Firewall",
         "link": "https://docs.oracle.com/iaas/releasenotes/network-firewall/advanced-url-filtering.htm",
         "summary": "",
@@ -794,16 +804,6 @@
         "summary": "",
         "date": "2026年12月14日",
         "date_iso": "2026-12-14",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "OCI"
-      },
-      {
-        "title": "New features in GoldenGate now available",
-        "link": "https://docs.oracle.com/iaas/releasenotes/goldengate/aicat.htm",
-        "summary": "",
-        "date": "2026年12月11日",
-        "date_iso": "2026-12-11",
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "OCI"
