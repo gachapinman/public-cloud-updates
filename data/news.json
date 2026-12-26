@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月26日 19:31 JST",
+  "updated": "2026年12月27日 00:55 JST",
   "clouds": {
     "azure": [
       {
@@ -407,6 +407,16 @@
     ],
     "gcp": [
       {
+        "title": "December 24, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_24_2026",
+        "summary": "Managed Service for Apache Spark Announcement New Managed Service for Apache Spark (formerly Dataproc on Compute Engine) subminor cluster image versions : 2.3.43-debian12, 2.3.43-ml-ubuntu22,…",
+        "date": "2026年12月24日",
+        "date_iso": "2026-12-24",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
+      {
         "title": "December 23, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_23_2026",
         "summary": "Apigee hybrid Announcement v1.17.9 On December 23, 2026, we released an updated version of the Apigee hybrid software, v1.17.9. For information about upgrading, see Upgrading Apigee hybrid to v1.17.9…",
@@ -594,16 +604,6 @@
         "date_iso": "2026-12-04",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
-        "tag": "GCP"
-      },
-      {
-        "title": "December 03, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
-        "summary": "Agent Platform Workbench Deprecated Gemini CLI removed from Agent Platform Workbench images The legacy Gemini CLI and its JupyterLab launcher extension have been removed from new Agent Platform…",
-        "date": "2026年12月3日",
-        "date_iso": "2026-12-03",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
         "tag": "GCP"
       }
     ],
