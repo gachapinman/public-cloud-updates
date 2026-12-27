@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月27日 19:39 JST",
+  "updated": "2026年12月28日 01:39 JST",
   "clouds": {
     "azure": [
       {
@@ -407,6 +407,16 @@
     ],
     "gcp": [
       {
+        "title": "December 26, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_26_2026",
+        "summary": "Gemini Enterprise Agent Platform Feature The x-goog-request-id HTTP response header is generally available in Gemini Enterprise Agent Platform for Gemini API generateContent backend responses and…",
+        "date": "2026年12月26日",
+        "date_iso": "2026-12-26",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
+      {
         "title": "December 24, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_24_2026",
         "summary": "Managed Service for Apache Spark Announcement New Managed Service for Apache Spark (formerly Dataproc on Compute Engine) subminor cluster image versions : 2.3.43-debian12, 2.3.43-ml-ubuntu22,…",
@@ -594,16 +604,6 @@
         "date_iso": "2026-12-05",
         "category": "ai-tag",
         "cat_label": "AI / ML",
-        "tag": "GCP"
-      },
-      {
-        "title": "December 04, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
-        "summary": "Apigee hybrid Announcement v1.15.12 On December 4, 2026, we released an updated version of the Apigee hybrid software, v1.15.12. For information about upgrading, see Upgrading Apigee hybrid to…",
-        "date": "2026年12月4日",
-        "date_iso": "2026-12-04",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
         "tag": "GCP"
       }
     ],
