@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月28日 15:40 JST",
+  "updated": "2026年12月28日 21:16 JST",
   "clouds": {
     "azure": [
       {
@@ -439,7 +439,7 @@
       {
         "title": "December 22, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_22_2026",
-        "summary": "Apigee Edge for Public Cloud Announcement Released the Edge Microgateway 3.3.13-sec.2 Docker container image update. This update rebuilds only the Docker image (…",
+        "summary": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available ( GA ) with the following updates: Online (blocking) training is enabled by default (…",
         "date": "2026年12月22日",
         "date_iso": "2026-12-22",
         "category": "ai-tag",
@@ -489,7 +489,7 @@
       {
         "title": "December 16, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
-        "summary": "Anti Money Laundering AI Announcement New minor engine version released for the retail line of business within the v004.009 version line ( aml-retail.default.v004.009.202611-000 ). This version…",
+        "summary": "AlloyDB for PostgreSQL Feature Database server compatibility with PostgreSQL version 19 is available in Preview . You can create AlloyDB clusters with PostgreSQL 19 compatibility by using the Google…",
         "date": "2026年12月16日",
         "date_iso": "2026-12-16",
         "category": "ai-tag",
@@ -549,11 +549,11 @@
       {
         "title": "December 10, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
-        "summary": "Apigee Edge for Public Cloud Announcement On December 10, 2026, Apigee began releasing Edge UI updates for Apigee Edge for Public Cloud. Fixed Bug ID Component Description 514281276 Edge UI Fixed an…",
+        "summary": "AlloyDB for PostgreSQL Feature You can estimate the peak memory required to build a Scalable Nearest Neighbors (ScaNN) index in AlloyDB for PostgreSQL by running the…",
         "date": "2026年12月10日",
         "date_iso": "2026-12-10",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
+        "category": "database-tag",
+        "cat_label": "データベース",
         "tag": "GCP"
       },
       {
@@ -569,11 +569,11 @@
       {
         "title": "December 08, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
-        "summary": "Apigee X Announcement Apigee Emulator Apigee Emulator v2.0.4 On December 8, 2026, we released Apigee Emulator version 2.0.4. This release upgrades the embedded Apache Cassandra from 4.0.19 to 5.0.7…",
+        "summary": "AlloyDB for PostgreSQL Feature Private Service Connect is now the default private IP connectivity option when you create an AlloyDB for PostgreSQL cluster in the Google Cloud console in a new Google…",
         "date": "2026年12月8日",
         "date_iso": "2026-12-08",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
+        "category": "database-tag",
+        "cat_label": "データベース",
         "tag": "GCP"
       },
       {
