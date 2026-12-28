@@ -1,7 +1,17 @@
 {
-  "updated": "2026年12月28日 21:16 JST",
+  "updated": "2026年12月29日 05:21 JST",
   "clouds": {
     "azure": [
+      {
+        "title": "Public Preview: One click upgrade to Hyperscale",
+        "link": "https://azure.microsoft.com/updates?id=583246",
+        "summary": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from…",
+        "date": "2026年12月29日",
+        "date_iso": "2026-12-29",
+        "category": "database-tag",
+        "cat_label": "データベース",
+        "tag": "AZURE"
+      },
       {
         "title": "Generally Available: Vector data type support in mssql-python",
         "link": "https://azure.microsoft.com/updates?id=583697",
@@ -191,19 +201,29 @@
         "category": "ai-tag",
         "cat_label": "AI / ML",
         "tag": "AZURE"
-      },
-      {
-        "title": "Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
-        "link": "https://azure.microsoft.com/updates?id=582067",
-        "summary": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or…",
-        "date": "2026年12月1日",
-        "date_iso": "2026-12-01",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AZURE"
       }
     ],
     "aws": [
+      {
+        "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+        "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core…",
+        "date": "2026年12月29日",
+        "date_iso": "2026-12-29",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+        "summary": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&amp;A that Quick customers in…",
+        "date": "2026年12月29日",
+        "date_iso": "2026-12-29",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
       {
         "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
@@ -378,26 +398,6 @@
         "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
         "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances , powered by AWS Graviton5 processors, are now available in Europe (Stockholm) region. AWS Graviton5 processors are the fifth generation of…",
-        "date": "2026年12月23日",
-        "date_iso": "2026-12-23",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
-        "summary": "Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8id instances offer 3 times more vCPUs, memory,…",
-        "date": "2026年12月23日",
-        "date_iso": "2026-12-23",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
-        "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Europe (Paris) Region. These instances are powered by AWS…",
         "date": "2026年12月23日",
         "date_iso": "2026-12-23",
         "category": "ai-tag",
