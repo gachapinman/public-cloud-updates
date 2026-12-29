@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月29日 05:21 JST",
+  "updated": "2026年12月29日 16:11 JST",
   "clouds": {
     "azure": [
       {
@@ -235,9 +235,29 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-        "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release…",
+        "title": "Amazon ECS Service Connect がサービス間通信での FIPS モードのサポートを開始",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+        "summary": "",
+        "date": "2026年12月24日",
+        "date_iso": "2026-12-24",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "新しい AWS の利用開始時のエクスペリエンスで、ビルダーのプロジェクトの配置先として、新たに 4 つの AWS リージョンが利用可能に",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+        "summary": "",
+        "date": "2026年12月24日",
+        "date_iso": "2026-12-24",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Aurora が PostgreSQL 18.7、17.12、16.16、15.20、14.25 のサポートを開始",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+        "summary": "",
         "date": "2026年12月24日",
         "date_iso": "2026-12-24",
         "category": "database-tag",
@@ -245,13 +265,43 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
-        "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you…",
+        "title": "Amazon EC2 M9g インスタンスを利用可能なリージョンが拡大",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+        "summary": "",
+        "date": "2026年12月24日",
+        "date_iso": "2026-12-24",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon EC2 C9g インスタンスを利用可能なリージョンが拡大",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+        "summary": "",
+        "date": "2026年12月24日",
+        "date_iso": "2026-12-24",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Claude Fable 5.2 と Mythos 5.2 が、Amazon Bedrock の EU クロスリージョン推論で利用可能に",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+        "summary": "",
         "date": "2026年12月24日",
         "date_iso": "2026-12-24",
         "category": "ai-tag",
         "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+        "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release…",
+        "date": "2026年12月24日",
+        "date_iso": "2026-12-24",
+        "category": "database-tag",
+        "cat_label": "データベース",
         "tag": "AWS"
       },
       {
@@ -265,69 +315,9 @@
         "tag": "AWS"
       },
       {
-        "title": "New AWS experience now places builders in four additional AWS Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
-        "summary": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo)…",
-        "date": "2026年12月24日",
-        "date_iso": "2026-12-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
-        "summary": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific…",
-        "date": "2026年12月24日",
-        "date_iso": "2026-12-24",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 M9g instances are now available in additional regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
-        "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth…",
-        "date": "2026年12月24日",
-        "date_iso": "2026-12-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 C9g instances are now available in additional regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
-        "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5…",
-        "date": "2026年12月24日",
-        "date_iso": "2026-12-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
-        "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data…",
-        "date": "2026年12月24日",
-        "date_iso": "2026-12-24",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
-        "summary": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions: Africa (Cape Town), Asia Pacific (Hong Kong), Asia Pacific (Taipei), Asia Pacific (Hyderabad), Asia Pacific (Jakarta),…",
-        "date": "2026年12月23日",
-        "date_iso": "2026-12-23",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "AWS Account Management now supports self-service account reopening",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
-        "summary": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the…",
+        "title": "AWS Systems Manager Quick Setup が、新たに 15 の AWS リージョンで利用可能に",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+        "summary": "",
         "date": "2026年12月23日",
         "date_iso": "2026-12-23",
         "category": "compute-tag",
@@ -335,19 +325,9 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
-        "summary": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia,…",
-        "date": "2026年12月23日",
-        "date_iso": "2026-12-23",
-        "category": "security-tag",
-        "cat_label": "セキュリティ",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon Cognito now supports shared managed login branding",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
-        "summary": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add…",
+        "title": "AWS アカウント管理がセルフサービスでのアカウント再開のサポートを開始",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+        "summary": "",
         "date": "2026年12月23日",
         "date_iso": "2026-12-23",
         "category": "compute-tag",
@@ -355,19 +335,39 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
-        "summary": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means…",
+        "title": "Amazon S3 Tables が、新たに 9 つの AWS リージョンで Apache Iceberg テーブルに行を直接書き込む機能のサポートを開始",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+        "summary": "",
         "date": "2026年12月23日",
         "date_iso": "2026-12-23",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
         "tag": "AWS"
       },
       {
-        "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and…",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
-        "summary": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended…",
+        "title": "Amazon Cognito がマネージドログインの共有ブランディングのサポートを開始",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/cognito-shared-branding/",
+        "summary": "",
+        "date": "2026年12月23日",
+        "date_iso": "2026-12-23",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon S3 Files が AWS European Sovereign Cloud で利用可能に",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+        "summary": "",
+        "date": "2026年12月23日",
+        "date_iso": "2026-12-23",
+        "category": "storage-tag",
+        "cat_label": "ストレージ",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon RDS for PostgreSQL が延長サポートのマイナーバージョン 13.23-rds.20261112、12.22-rds.20261113、11.22-rds.20261202 を発表",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+        "summary": "",
         "date": "2026年12月23日",
         "date_iso": "2026-12-23",
         "category": "database-tag",
@@ -375,37 +375,47 @@
         "tag": "AWS"
       },
       {
-        "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
-        "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are now available in the Europe (Stockholm) region. These instances are powered by AWS Graviton5 processors, the fifth generation of…",
+        "title": "Amazon EC2 C9gd インスタンスが欧州 (ストックホルム) で利用可能に",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+        "summary": "",
         "date": "2026年12月23日",
         "date_iso": "2026-12-23",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
-        "title": "Amazon EC2 M8gd instances are now available in additional regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
-        "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Asia Pacific (Osaka) and Israel (Tel Aviv) AWS Regions.…",
+        "title": "Amazon EC2 M8gd インスタンスを利用可能なリージョンが拡大",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+        "summary": "",
         "date": "2026年12月23日",
         "date_iso": "2026-12-23",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
-        "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
-        "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances , powered by AWS Graviton5 processors, are now available in Europe (Stockholm) region. AWS Graviton5 processors are the fifth generation of…",
+        "title": "Amazon EC2 M9gd インスタンスが欧州 (ストックホルム) で利用可能に",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+        "summary": "",
         "date": "2026年12月23日",
         "date_iso": "2026-12-23",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 28, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_28_2026",
+        "summary": "Apigee hybrid Announcement v1.16.18 On December 28, 2026, we released an updated version of the Apigee hybrid software, v1.16.18. For information about upgrading, see Upgrading Apigee hybrid to…",
+        "date": "2026年12月28日",
+        "date_iso": "2026-12-28",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "GCP"
+      },
       {
         "title": "December 26, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_26_2026",
@@ -594,16 +604,6 @@
         "date_iso": "2026-12-06",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
-        "tag": "GCP"
-      },
-      {
-        "title": "December 05, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_05_2026",
-        "summary": "Gemini Enterprise Feature Gemini Enterprise: Oracle NetSuite data store The Oracle NetSuite data store is generally available (GA) in Gemini Enterprise. You can connect Oracle NetSuite to search and…",
-        "date": "2026年12月5日",
-        "date_iso": "2026-12-05",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
         "tag": "GCP"
       }
     ],
