@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月30日 02:33 JST",
+  "updated": "2026年12月30日 15:33 JST",
   "clouds": {
     "azure": [
       {
@@ -205,6 +205,36 @@
     ],
     "aws": [
       {
+        "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+        "summary": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units…",
+        "date": "2026年12月30日",
+        "date_iso": "2026-12-30",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+        "summary": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the…",
+        "date": "2026年12月30日",
+        "date_iso": "2026-12-30",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+        "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment.…",
+        "date": "2026年12月30日",
+        "date_iso": "2026-12-30",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
         "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
         "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core…",
@@ -373,39 +403,19 @@
         "category": "database-tag",
         "cat_label": "データベース",
         "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 C9gd インスタンスが欧州 (ストックホルム) で利用可能に",
-        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
-        "summary": "",
-        "date": "2026年12月23日",
-        "date_iso": "2026-12-23",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 M8gd インスタンスを利用可能なリージョンが拡大",
-        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
-        "summary": "",
-        "date": "2026年12月23日",
-        "date_iso": "2026-12-23",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 M9gd インスタンスが欧州 (ストックホルム) で利用可能に",
-        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
-        "summary": "",
-        "date": "2026年12月23日",
-        "date_iso": "2026-12-23",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 29, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_29_2026",
+        "summary": "Firestore in Datastore mode Feature Requests tags are available for Datastore. These tags let you attach custom tags to database requests. You can then use these tags to analyze requests in the usage…",
+        "date": "2026年12月29日",
+        "date_iso": "2026-12-29",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
       {
         "title": "December 28, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_28_2026",
@@ -594,16 +604,6 @@
         "date_iso": "2026-12-07",
         "category": "ai-tag",
         "cat_label": "AI / ML",
-        "tag": "GCP"
-      },
-      {
-        "title": "December 06, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
-        "summary": "Google SecOps Feature Log Types and Parsers in Content Hub This feature is in public preview. You can now browse, search, and inspect supported log types and parsers (default, custom, and parser…",
-        "date": "2026年12月6日",
-        "date_iso": "2026-12-06",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
         "tag": "GCP"
       }
     ],
