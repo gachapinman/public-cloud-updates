@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月31日 20:28 JST",
+  "updated": "2027年01月01日 02:31 JST",
   "clouds": {
     "azure": [
       {
@@ -409,11 +409,11 @@
       {
         "title": "December 30, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_30_2026",
-        "summary": "Google SecOps Deprecated SecOps Labs reaching end of life SecOps Labs is reaching end of life and will no longer be available after January 11, 2027. Knowledge Catalog Feature Nine additional…",
+        "summary": "Apigee hybrid Announcement v1.17.10 On December 30, 2026, we released an updated version of the Apigee hybrid software, v1.17.10. For information about upgrading, see Upgrading Apigee hybrid to…",
         "date": "2026年12月30日",
         "date_iso": "2026-12-30",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
         "tag": "GCP"
       },
       {
