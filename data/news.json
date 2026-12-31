@@ -1,5 +1,5 @@
 {
-  "updated": "2026年12月31日 02:18 JST",
+  "updated": "2026年12月31日 15:25 JST",
   "clouds": {
     "azure": [
       {
@@ -225,6 +225,16 @@
         "tag": "AWS"
       },
       {
+        "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+        "summary": "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored…",
+        "date": "2026年12月30日",
+        "date_iso": "2026-12-30",
+        "category": "security-tag",
+        "cat_label": "セキュリティ",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
         "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment.…",
@@ -393,19 +403,19 @@
         "category": "storage-tag",
         "cat_label": "ストレージ",
         "tag": "AWS"
-      },
-      {
-        "title": "Amazon RDS for PostgreSQL が延長サポートのマイナーバージョン 13.23-rds.20261112、12.22-rds.20261113、11.22-rds.20261202 を発表",
-        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
-        "summary": "",
-        "date": "2026年12月23日",
-        "date_iso": "2026-12-23",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 30, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_30_2026",
+        "summary": "Google SecOps Deprecated SecOps Labs reaching end of life SecOps Labs is reaching end of life and will no longer be available after January 11, 2027. Knowledge Catalog Feature Nine additional…",
+        "date": "2026年12月30日",
+        "date_iso": "2026-12-30",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
       {
         "title": "December 29, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_29_2026",
@@ -594,16 +604,6 @@
         "date_iso": "2026-12-08",
         "category": "database-tag",
         "cat_label": "データベース",
-        "tag": "GCP"
-      },
-      {
-        "title": "December 07, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
-        "summary": "Agent Registry Feature Customer-managed encryption keys (CMEK) for standalone skills in Agent Registry are generally available (GA) . You can protect skill payloads at rest in the us and eu locations…",
-        "date": "2026年12月7日",
-        "date_iso": "2026-12-07",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
         "tag": "GCP"
       }
     ],
