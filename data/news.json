@@ -1,5 +1,5 @@
 {
-  "updated": "2027年01月01日 20:43 JST",
+  "updated": "2027年01月02日 02:45 JST",
   "clouds": {
     "azure": [
       {
@@ -265,9 +265,19 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
-        "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core…",
+        "title": "AWS IoT Core がカスタムドメイン向けの P-384 サーバー証明書のサポートを開始",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+        "summary": "",
+        "date": "2026年12月29日",
+        "date_iso": "2026-12-29",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "AWS Quick が AWS GovCloud (米国西部) で Flows による自動化、リサーチ、機能が強化されたエージェント、新しいウェブエクスペリエンスの提供を開始",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+        "summary": "",
         "date": "2026年12月29日",
         "date_iso": "2026-12-29",
         "category": "ai-tag",
@@ -275,28 +285,38 @@
         "tag": "AWS"
       },
       {
-        "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
-        "summary": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&amp;A that Quick customers in…",
-        "date": "2026年12月29日",
-        "date_iso": "2026-12-29",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
-        "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a…",
+        "title": "Amazon EC2 M8a インスタンスが欧州 (ロンドン) リージョンで利用可能に",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+        "summary": "",
         "date": "2026年12月25日",
         "date_iso": "2026-12-25",
-        "category": "ai-tag",
-        "cat_label": "AI / ML",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Amazon RDS が Microsoft SQL Server の最新の累積更新プログラムおよび GDR 更新プログラムをサポート",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+        "summary": "",
+        "date": "2026年12月24日",
+        "date_iso": "2026-12-24",
+        "category": "database-tag",
+        "cat_label": "データベース",
         "tag": "AWS"
       },
       {
         "title": "Amazon ECS Service Connect がサービス間通信での FIPS モードのサポートを開始",
         "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+        "summary": "",
+        "date": "2026年12月24日",
+        "date_iso": "2026-12-24",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Bring-Your-Own-License (BYOL) WorkSpaces のインプレースアップグレード",
+        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
         "summary": "",
         "date": "2026年12月24日",
         "date_iso": "2026-12-24",
@@ -352,26 +372,6 @@
         "date_iso": "2026-12-24",
         "category": "ai-tag",
         "cat_label": "AI / ML",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-        "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release…",
-        "date": "2026年12月24日",
-        "date_iso": "2026-12-24",
-        "category": "database-tag",
-        "cat_label": "データベース",
-        "tag": "AWS"
-      },
-      {
-        "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
-        "summary": "AWS announces in-place upgrades for Windows 11&nbsp;Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the…",
-        "date": "2026年12月24日",
-        "date_iso": "2026-12-24",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
         "tag": "AWS"
       },
       {
