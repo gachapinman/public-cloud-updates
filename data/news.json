@@ -1,5 +1,5 @@
 {
-  "updated": "2027年01月01日 02:31 JST",
+  "updated": "2027年01月01日 15:58 JST",
   "clouds": {
     "azure": [
       {
@@ -205,6 +205,26 @@
     ],
     "aws": [
       {
+        "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+        "summary": "Amazon Connect Customer now supports agent proficiency levels from 0 to 10, up from 1 to 5. With agent proficiency-based routing, contact centers can match each contact to an agent with the right…",
+        "date": "2027年1月1日",
+        "date_iso": "2027-01-01",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "AWS"
+      },
+      {
+        "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+        "summary": "Today, Kimi K3.2 Flash from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance that customers rely on. Customers using Amazon…",
+        "date": "2026年12月31日",
+        "date_iso": "2026-12-31",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "AWS"
+      },
+      {
         "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
         "summary": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units…",
@@ -383,29 +403,19 @@
         "category": "storage-tag",
         "cat_label": "ストレージ",
         "tag": "AWS"
-      },
-      {
-        "title": "Amazon Cognito がマネージドログインの共有ブランディングのサポートを開始",
-        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/cognito-shared-branding/",
-        "summary": "",
-        "date": "2026年12月23日",
-        "date_iso": "2026-12-23",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
-        "tag": "AWS"
-      },
-      {
-        "title": "Amazon S3 Files が AWS European Sovereign Cloud で利用可能に",
-        "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
-        "summary": "",
-        "date": "2026年12月23日",
-        "date_iso": "2026-12-23",
-        "category": "storage-tag",
-        "cat_label": "ストレージ",
-        "tag": "AWS"
       }
     ],
     "gcp": [
+      {
+        "title": "December 31, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_31_2026",
+        "summary": "Apigee hybrid Announcement v1.15.15 On December 31, 2026, we released an updated version of the Apigee hybrid software, v1.15.15. For information about upgrading, see Upgrading Apigee hybrid to…",
+        "date": "2026年12月31日",
+        "date_iso": "2026-12-31",
+        "category": "compute-tag",
+        "cat_label": "コンピューティング",
+        "tag": "GCP"
+      },
       {
         "title": "December 30, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_30_2026",
@@ -594,16 +604,6 @@
         "date_iso": "2026-12-09",
         "category": "compute-tag",
         "cat_label": "コンピューティング",
-        "tag": "GCP"
-      },
-      {
-        "title": "December 08, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
-        "summary": "AlloyDB for PostgreSQL Feature Private Service Connect is now the default private IP connectivity option when you create an AlloyDB for PostgreSQL cluster in the Google Cloud console in a new Google…",
-        "date": "2026年12月8日",
-        "date_iso": "2026-12-08",
-        "category": "database-tag",
-        "cat_label": "データベース",
         "tag": "GCP"
       }
     ],
