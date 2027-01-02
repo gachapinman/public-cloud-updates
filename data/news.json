@@ -1,5 +1,5 @@
 {
-  "updated": "2027年01月02日 02:45 JST",
+  "updated": "2027年01月02日 15:22 JST",
   "clouds": {
     "azure": [
       {
@@ -407,6 +407,16 @@
     ],
     "gcp": [
       {
+        "title": "January 01, 2027",
+        "link": "https://docs.cloud.google.com/release-notes#January_01_2027",
+        "summary": "Cloud SQL for MySQL Announcement All Cloud SQL for MySQL 8.0 instances are now enrolled in Cloud SQL extended support. Important: Extended support is a paid service and is in addition to the current…",
+        "date": "2027年1月1日",
+        "date_iso": "2027-01-01",
+        "category": "ai-tag",
+        "cat_label": "AI / ML",
+        "tag": "GCP"
+      },
+      {
         "title": "December 31, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_31_2026",
         "summary": "Apigee hybrid Announcement v1.15.15 On December 31, 2026, we released an updated version of the Apigee hybrid software, v1.15.15. For information about upgrading, see Upgrading Apigee hybrid to…",
@@ -594,16 +604,6 @@
         "date_iso": "2026-12-10",
         "category": "database-tag",
         "cat_label": "データベース",
-        "tag": "GCP"
-      },
-      {
-        "title": "December 09, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
-        "summary": "Apigee hybrid Announcement v1.16.16 On December 9, 2026, we released an updated version of the Apigee hybrid software, v1.16.16. For information about upgrading, see Upgrading Apigee hybrid to…",
-        "date": "2026年12月9日",
-        "date_iso": "2026-12-09",
-        "category": "compute-tag",
-        "cat_label": "コンピューティング",
         "tag": "GCP"
       }
     ],
